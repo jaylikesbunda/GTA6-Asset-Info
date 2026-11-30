@@ -54,6 +54,7 @@ by signature and named from strings inside resources, `gta6.db`, GXT keys or has
 | Animation | `anim.rpf` | [animation](../formats/12-animation.md) |
 | Scripts, localization | PSIN, LSNS, GXT | [scripts](../formats/13-scripts.md), [localization](../formats/15-localization.md) |
 | Shaders, PSO | XDAT, PSIN, RBF0 | [shaders](../formats/06-shaders.md), [PSO/RBF](../formats/14-pso-rbf.md) |
+| Character appearance | `packs.rpf`, peds TTDB | [appearance](appearance.md) |
 
 ## What is understood
 

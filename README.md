@@ -1,4 +1,4 @@
-﻿# GTA VI (Xbox Series): formats, packaging and executable notes
+# GTA VI (Xbox Series): formats, packaging and executable notes
 
 Unofficial technical documentation for the Xbox Series build of GTA VI. It describes how the game
 is packaged, how its executable is structured, and how its asset formats are laid out, as a starting

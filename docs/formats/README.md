@@ -55,6 +55,7 @@ differ.
 | [26-roads](26-roads.md) | Road graph nodes, links, lanes, speed limits | Decoded; 34/51 flags |
 | [27-other](27-other.md) | PSO, RBF, BVH4, audio, animation, body shape, video, UI | Mixed |
 | [28-radio](28-radio.md) | Radio station resolution and scheduling | Inferred |
+| [29-timecycle](29-timecycle.md) | Timecycle modifier XML and verified post-processing tags | Verified subset |
 
 Pages 20-28 are adapted from [GTA6-Asset-Info](https://github.com/jaylikesbunda/GTA6-Asset-Info)
 (GPL-3.0) and checked against local evidence. They use the same confidence labels.

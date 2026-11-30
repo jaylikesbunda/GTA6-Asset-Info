@@ -26,9 +26,9 @@ reading that has not been settled; `unknown` means exactly that.
 | [Overview](overview.md) | Scope, evidence levels, what is and is not proven |
 | [Content](content.md) | What the package contains, by area |
 | [Legal](legal.md) | What this documentation does and does not cover |
-| [Formats](formats/README.md) | 28 pages: RPF9, RSC8, textures, models, map, audio, video, animation, scripts, materials, world |
+| [Formats](formats/README.md) | 29 pages: RPF9, RSC8, textures, models, map, audio, video, animation, scripts, materials, world, timecycle |
 | [Protocols](protocols/README.md) | 8 pages: GDK, D3D12.X, XMem, content mount, DirectStorage, PresentX, package |
-| [Modding](modding/README.md) | Where assets live and how the container chain fits together |
+| [Modding](modding/README.md) | Where assets live, character appearance, and the container chain |
 | [EXE](exe/README.md) | Static structure: frame loop, present pump, pass resolver |
 
 ## Conventions
